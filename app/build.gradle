@@ -30,9 +30,8 @@ android {
 }
 
 dependencies {
-    // Xposed Framework API
-    compileOnly 'de.robv.android.xposed:api:82'
-    compileOnly 'de.robv.android.xposed:api:82:sources'
+    // Xposed Framework API - using local stubs
+    // compileOnly 'de.robv.android.xposed:api:82' // Using local stubs instead
     
     // AndroidX dependencies
     implementation 'androidx.appcompat:appcompat:1.6.1'
